@@ -1,0 +1,9 @@
+{
+  "addons": {
+    "site-details-checker@camerondyas.com": {
+      "updates": [
+        { "version": "2.6", "update_link": "https://cam-byte.github.io/site-details-checker-updates/site-details-checker-2.6.xpi" }
+      ]
+    }
+  }
+}
